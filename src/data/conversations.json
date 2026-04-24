@@ -1,0 +1,310 @@
+[
+  {
+    "id": "conv-001",
+    "participant_ids": ["usr-001", "usr-002"],
+    "type": "roommate",
+    "messages": [
+      {
+        "id": "msg-001-1",
+        "sender_id": "usr-001",
+        "content": "Hey! I saw your profile and it looks like we might be a good match. I'm a CS junior, pretty chill — do you have a roommate yet?",
+        "timestamp": "2026-04-10T14:22:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-001-2",
+        "sender_id": "usr-002",
+        "content": "Hi! I don't have one yet. I'm a psych senior finishing my thesis. What's your sleep schedule like?",
+        "timestamp": "2026-04-10T14:45:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-001-3",
+        "sender_id": "usr-001",
+        "content": "Honestly kind of a night owl when I'm coding but I use headphones and don't make noise. I keep my space clean too.",
+        "timestamp": "2026-04-10T15:01:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-001-4",
+        "sender_id": "usr-002",
+        "content": "That works for me as long as it's quiet after like 11. I'm up at 6am for the gym so I just need mornings to be peaceful.",
+        "timestamp": "2026-04-10T15:18:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-001-5",
+        "sender_id": "usr-001",
+        "content": "Totally doable. Do you have a place in mind or are you still looking? I've been looking at Pine Hills mostly.",
+        "timestamp": "2026-04-10T15:22:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-001-6",
+        "sender_id": "usr-002",
+        "content": "Same, Pine Hills is perfect. I was looking at that 2BR on Madison Ave for $1150. Split it would be like $575 each. You wanna go see it?",
+        "timestamp": "2026-04-10T15:35:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-001-7",
+        "sender_id": "usr-001",
+        "content": "YES that's so reasonable. I'm free Saturday morning if you want to set up a showing?",
+        "timestamp": "2026-04-10T15:40:00Z",
+        "read": false
+      }
+    ]
+  },
+  {
+    "id": "conv-002",
+    "participant_ids": ["usr-005", "usr-003"],
+    "type": "roommate",
+    "messages": [
+      {
+        "id": "msg-002-1",
+        "sender_id": "usr-005",
+        "content": "Yo Marcus! Saw your profile, I'm DeShawn. You seem pretty social — are you trying to find a place with a chill vibe?",
+        "timestamp": "2026-04-08T11:10:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-002-2",
+        "sender_id": "usr-003",
+        "content": "Yeah for sure, I don't want to live somewhere super strict. What's your deal?",
+        "timestamp": "2026-04-08T11:25:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-002-3",
+        "sender_id": "usr-005",
+        "content": "I play ball and watch a lot of NBA games. Sometimes people come over to watch. Nothing crazy, just regular college stuff.",
+        "timestamp": "2026-04-08T11:30:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-002-4",
+        "sender_id": "usr-003",
+        "content": "That sounds solid. I watch games too. What's your budget? I'm looking for something under $900 so I need a 2BR split.",
+        "timestamp": "2026-04-08T11:44:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-002-5",
+        "sender_id": "usr-005",
+        "content": "Same. I've been looking at Quail St — there's a 3BR there for $1200. With a third person that's only $400 each. You know anyone else?",
+        "timestamp": "2026-04-08T12:02:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-002-6",
+        "sender_id": "usr-003",
+        "content": "Maybe my boy Tyler from my floor, he's a freshman but seems chill. Let me ask him.",
+        "timestamp": "2026-04-08T12:20:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-002-7",
+        "sender_id": "usr-005",
+        "content": "Perfect. That $400 each would be crazy good. Let me know what he says.",
+        "timestamp": "2026-04-08T12:22:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-002-8",
+        "sender_id": "usr-003",
+        "content": "He's in. Can you DM the landlord to set up a viewing?",
+        "timestamp": "2026-04-08T18:45:00Z",
+        "read": false
+      }
+    ]
+  },
+  {
+    "id": "conv-003",
+    "participant_ids": ["usr-008", "usr-004"],
+    "type": "roommate",
+    "messages": [
+      {
+        "id": "msg-003-1",
+        "sender_id": "usr-008",
+        "content": "Hi Lily — I'm Samara. I'm a nursing senior and I saw you're a grad student. Our profiles seem really similar honestly.",
+        "timestamp": "2026-04-09T09:15:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-003-2",
+        "sender_id": "usr-004",
+        "content": "Hi Samara! Yes I noticed that too. I keep very quiet hours and I'm an early bird. What are your clinical hours like?",
+        "timestamp": "2026-04-09T09:40:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-003-3",
+        "sender_id": "usr-008",
+        "content": "They vary a lot — sometimes I'm out by 5am, sometimes not until evening. But I'm very quiet when I come in and out.",
+        "timestamp": "2026-04-09T09:52:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-003-4",
+        "sender_id": "usr-004",
+        "content": "That's completely fine. I sleep with earplugs anyway. I just need the kitchen and living room to stay clean.",
+        "timestamp": "2026-04-09T10:08:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-003-5",
+        "sender_id": "usr-008",
+        "content": "100% same. I actually do meal prep on Sundays so the kitchen is always spotless after. Anything else you want to know?",
+        "timestamp": "2026-04-09T10:20:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-003-6",
+        "sender_id": "usr-004",
+        "content": "Do you have a specific neighborhood in mind? I'm looking at Washington Ave — close to the bus and the library.",
+        "timestamp": "2026-04-09T10:31:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-003-7",
+        "sender_id": "usr-008",
+        "content": "Washington Ave works great for me, it's close to the hospital too. Should we look at the 2BR on Washington for $900?",
+        "timestamp": "2026-04-09T10:40:00Z",
+        "read": false
+      }
+    ]
+  },
+  {
+    "id": "conv-004",
+    "participant_ids": ["usr-010", "usr-014"],
+    "type": "roommate",
+    "messages": [
+      {
+        "id": "msg-004-1",
+        "sender_id": "usr-010",
+        "content": "Hey Naomi! I'm Emma — social work undergrad. I saw you're getting your MSW? That's awesome, how are you liking it?",
+        "timestamp": "2026-04-11T16:00:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-004-2",
+        "sender_id": "usr-014",
+        "content": "Hi Emma! I love it, super intense but worth it. I have a cat named Juniper though — is that a dealbreaker?",
+        "timestamp": "2026-04-11T16:22:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-004-3",
+        "sender_id": "usr-010",
+        "content": "Oh I love cats! I also have a small dog so we'd need a pet-friendly place. Think that's doable?",
+        "timestamp": "2026-04-11T16:30:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-004-4",
+        "sender_id": "usr-014",
+        "content": "There are a few — I saw one on Madison Ave that allows pets with a $200 deposit. Two bedrooms for $1150.",
+        "timestamp": "2026-04-11T16:45:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-004-5",
+        "sender_id": "usr-010",
+        "content": "That's $575 each — very reasonable for Pine Hills. Do you know if the landlord is good?",
+        "timestamp": "2026-04-11T16:50:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-004-6",
+        "sender_id": "usr-014",
+        "content": "The listing says fast response time and it's verified. I messaged the landlord and they said they're happy to schedule this weekend.",
+        "timestamp": "2026-04-11T17:05:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-004-7",
+        "sender_id": "usr-010",
+        "content": "Saturday at 10am works for me. Let's do it!",
+        "timestamp": "2026-04-11T17:10:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-004-8",
+        "sender_id": "usr-014",
+        "content": "Confirmed! I'll send you the address. So excited — I think we'll be a great match.",
+        "timestamp": "2026-04-11T17:15:00Z",
+        "read": false
+      }
+    ]
+  },
+  {
+    "id": "conv-005",
+    "participant_ids": ["usr-009", "usr-012"],
+    "type": "landlord",
+    "messages": [
+      {
+        "id": "msg-005-1",
+        "sender_id": "usr-009",
+        "content": "Hi, I'm interested in the 3BR on State Street for $1300. Is it still available for September?",
+        "timestamp": "2026-04-12T10:00:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-005-2",
+        "sender_id": "usr-012",
+        "content": "Hi Carlos, yes it is! We have one unit left with a September 1 move-in. Are you looking for just yourself or with roommates?",
+        "timestamp": "2026-04-12T10:30:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-005-3",
+        "sender_id": "usr-009",
+        "content": "With two other grad students — we're all from the poli sci program. Is the rooftop accessible year-round?",
+        "timestamp": "2026-04-12T10:45:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-005-4",
+        "sender_id": "usr-012",
+        "content": "Yes! The rooftop is open all year and we recently added outdoor seating up there. Grad students are actually our preferred tenants.",
+        "timestamp": "2026-04-12T11:10:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-005-5",
+        "sender_id": "usr-009",
+        "content": "That's great. What's included in the $1300 — is it per person or for the whole unit?",
+        "timestamp": "2026-04-12T11:20:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-005-6",
+        "sender_id": "usr-012",
+        "content": "That's for the whole unit. So split three ways it's just $433/month each. Water and trash are included; you pay electric and gas.",
+        "timestamp": "2026-04-12T11:35:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-005-7",
+        "sender_id": "usr-009",
+        "content": "That's a really good deal for downtown. Can we schedule a showing this week? I'm free Thursday after 4pm.",
+        "timestamp": "2026-04-12T11:45:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-005-8",
+        "sender_id": "usr-012",
+        "content": "Thursday at 4:30pm works. I'll send you the exact address and buzzer code. See you then!",
+        "timestamp": "2026-04-12T12:00:00Z",
+        "read": true
+      },
+      {
+        "id": "msg-005-9",
+        "sender_id": "usr-009",
+        "content": "Perfect — thanks for the quick response. See you Thursday.",
+        "timestamp": "2026-04-12T12:05:00Z",
+        "read": false
+      }
+    ]
+  }
+]
